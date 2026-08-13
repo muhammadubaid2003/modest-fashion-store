@@ -1,0 +1,194 @@
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700;800;900&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap');
+@import "tailwindcss";
+
+:root {
+  --background: #FAF8F5; /* Silk Pearl White */
+  --background-soft: #F3ECE2; /* Soft Warm Silk */
+  --pink-light: #F5E5E8; /* Delicate Light Pink */
+  --pink-soft: #E8C8CD; /* Soft Blush Pink */
+  --royal-burgundy: #7A1C2E; /* Royal Imperial Velvet Maroon */
+  --royal-burgundy-hover: #5F1321;
+  --gold: #D4AF37; /* Royal Metallic Gold Leaf */
+  --gold-dark: #B8860B; /* Antique Gold */
+  --gold-light: #F4E2B2; /* Champagne Silk Gold */
+  --text: #1C2421; /* Rich Dark Charcoal */
+  --text-muted: #6B7270; /* Soft Slate Taupe */
+  --border-gold: #E5D5AB; /* Delicate Gold Foil Border */
+  --border-subtle: #E8E2D6; /* Warm Pearl Border */
+  --font-royal: 'Cinzel', serif;
+  --font-serif: 'Cormorant Garamond', Georgia, serif;
+  --font-sans: 'Plus Jakarta Sans', system-ui, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--background);
+  color: var(--text);
+  font-family: var(--font-sans);
+  letter-spacing: -0.01em;
+  position: relative;
+}
+
+/* GLOBAL ELEGANT ROYAL PATTERN BACKGROUND OVERLAY FOR FULL APP */
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 0;
+  opacity: 0.04;
+  background-image: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' stroke='%23B88E4C' stroke-width='0.8'%3E%3Cpath d='M30 0 L60 30 L30 60 L0 30 Z'/%3E%3Ccircle cx='30' cy='30' r='12'/%3E%3Ccircle cx='0' cy='0' r='6'/%3E%3Ccircle cx='60' cy='0' r='6'/%3E%3Ccircle cx='0' cy='60' r='6'/%3E%3Ccircle cx='60' cy='60' r='6'/%3E%3C/g%3E%3C/svg%3E");
+  background-repeat: repeat;
+}
+
+h1, h2, h3, .font-serif {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+}
+
+.font-royal {
+  font-family: 'Cinzel', serif;
+}
+
+/* Light Pink & Royal Brand Utility Classes */
+.bg-light-pink {
+  background-color: #F5E5E8;
+}
+
+.bg-soft-blush {
+  background-color: #E8C8CD;
+}
+
+.bg-royal-burgundy {
+  background-color: #7A1C2E;
+}
+
+.text-royal-gold {
+  color: #D4AF37;
+}
+
+.text-royal-burgundy {
+  color: #7A1C2E;
+}
+
+.border-royal-gold {
+  border-color: #D4AF37;
+}
+
+.border-gold-subtle {
+  border-color: #E5D5AB;
+}
+
+/* Metallic Gold Gradient Text */
+.text-gold-gradient {
+  background: linear-gradient(135deg, #7A1C2E 0%, #D4AF37 50%, #B8860B 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.bg-gold-gradient {
+  background: linear-gradient(135deg, #D4AF37 0%, #B8860B 100%);
+}
+
+.bg-gold-subtle {
+  background: linear-gradient(135deg, #FDFBF7 0%, #F5EEDC 100%);
+}
+
+/* INFINITE MARQUEE TICKER ANIMATION */
+@keyframes marquee {
+  0% {
+    transform: translateX(0%);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.animate-marquee-scroll {
+  display: flex;
+  width: max-content;
+  animation: marquee 28s linear infinite;
+}
+
+.animate-marquee-scroll:hover {
+  animation-play-state: paused;
+}
+
+/* ELEGANT SCROLL & ENTRANCE ANIMATIONS */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(24px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes floatSlow {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-8px);
+  }
+}
+
+@keyframes pulseGlow {
+  0%, 100% {
+    box-shadow: 0 0 0 0 rgba(212, 175, 55, 0.4);
+  }
+  50% {
+    box-shadow: 0 0 20px 4px rgba(212, 175, 55, 0.6);
+  }
+}
+
+.animate-fade-in-up {
+  animation: fadeInUp 0.8s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.animate-float-slow {
+  animation: floatSlow 4s ease-in-out infinite;
+}
+
+.animate-pulse-glow {
+  animation: pulseGlow 3s ease-in-out infinite;
+}
+
+/* Luxury Card Shadow & Hover Glow */
+.royal-shadow {
+  box-shadow: 0 10px 30px -10px rgba(122, 28, 46, 0.08);
+}
+
+.royal-hover-glow {
+  transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.royal-hover-glow:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 18px 40px -8px rgba(212, 175, 55, 0.3), 0 0 1px 1px rgba(212, 175, 55, 0.4);
+}
+
+/* Custom Soft Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #FAF8F5;
+}
+::-webkit-scrollbar-thumb {
+  background: #D4AF37;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #B8860B;
+}
+
+/* Selection */
+::selection {
+  background-color: #7A1C2E;
+  color: #F4E2B2;
+}
