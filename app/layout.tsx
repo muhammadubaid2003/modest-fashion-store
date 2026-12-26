@@ -4,7 +4,7 @@ import { CartProvider } from '@/lib/cartContext';
 
 export const metadata: Metadata = {
   title: 'HIJAB UN NISA | Royal Modest Couture & Luxury Hijabs',
-  description: 'Experience haute couture modesty with hand-crafted chiffon hijabs, royal Saudi niqabs, silk undercaps, and gold-trimmed modest essentials.',
+  description: 'Experience haute couture modesty with hand-crafted chiffon hijabs, niqabs, hijab caps, and gold-trimmed modest essentials.',
 };
 
 export default function RootLayout({
