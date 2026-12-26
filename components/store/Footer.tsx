@@ -40,16 +40,16 @@ export default function Footer({ storeName = 'Hijab Un Nisa' }: { storeName?: st
           <div className="flex items-center justify-center gap-3 p-4 bg-[#28161C]/90 rounded-xs border border-[#D4AF37]/30 shadow-sm backdrop-blur-xs">
             <ShieldCheck className="w-6 h-6 text-[#D4AF37] flex-shrink-0" />
             <div className="text-left">
-              <h5 className="font-royal text-xs font-bold uppercase tracking-[0.2em] text-[#F4E2B2]">Secure COD</h5>
-              <p className="text-xs text-[#E8D8DA] font-medium">Cash on Delivery across all Cities in Pakistan</p>
+              <h5 className="font-royal text-xs font-bold uppercase tracking-[0.2em] text-[#F4E2B2]">WHATSAPP</h5>
+              <p className="text-xs text-[#E8D8DA] font-medium">0330 4099218</p>
             </div>
           </div>
 
           <div className="flex items-center justify-center gap-3 p-4 bg-[#28161C]/90 rounded-xs border border-[#D4AF37]/30 shadow-sm backdrop-blur-xs">
             <Sparkles className="w-6 h-6 text-[#D4AF37] flex-shrink-0" />
             <div className="text-left">
-              <h5 className="font-royal text-xs font-bold uppercase tracking-[0.2em] text-[#F4E2B2]">Bespoke Packaging</h5>
-              <p className="text-xs text-[#E8D8DA] font-medium">Delivered in Royal Signature Gift Box</p>
+              <h5 className="font-royal text-xs font-bold uppercase tracking-[0.2em] text-[#F4E2B2]">INSTAGRAM</h5>
+              <p className="text-xs text-[#E8D8DA] font-medium">@hijab_un_nisa678</p>
             </div>
           </div>
         </div>
@@ -71,13 +71,13 @@ export default function Footer({ storeName = 'Hijab Un Nisa' }: { storeName?: st
                   {storeName}
                 </h3>
                 <span className="text-[9px] uppercase tracking-[0.35em] text-[#D4AF37] font-extrabold block">
-                  ✦ Modest • Elegant • Timeless ✦
+                  Hijabs
                 </span>
               </div>
             </div>
 
             <p className="text-xs text-[#E8D8DA] leading-relaxed max-w-sm font-light">
-              At Hijab Un Nisa, we define haute couture modesty. Hand-selected premium fabrics, regal Saudi cuts, and timeless accessories crafted for modesty across Pakistan.
+              Hijabs, niqabs and accessories. Saudi Georgette, Organic Modal, Silk and Chiffon Georgette. 
             </p>
 
             <div className="pt-2 text-xs text-[#F4E2B2] space-y-1 font-mono font-bold tracking-wider">
@@ -95,7 +95,7 @@ export default function Footer({ storeName = 'Hijab Un Nisa' }: { storeName?: st
               <li><Link href="/collections/all?newArrival=true" className="hover:text-[#D4AF37] transition-colors flex items-center gap-1.5"><Sparkles className="w-3 h-3 text-[#D4AF37]" /> New Arrivals</Link></li>
               <li><Link href="/collections/hijabs" className="hover:text-[#D4AF37] transition-colors">Chiffon Hijabs</Link></li>
               <li><Link href="/collections/niqabs" className="hover:text-[#D4AF37] transition-colors">Saudi Niqab Veil</Link></li>
-              <li><Link href="/collections/accessories" className="hover:text-[#D4AF37] transition-colors">Gold Hijab Pins & Magnets</Link></li>
+              <li><Link href="/collections/accessories" className="hover:text-[#D4AF37] transition-colors">Hijab Pins & Magnets</Link></li>
               <li><Link href="/collections/all?bestSeller=true" className="hover:text-[#D4AF37] transition-colors">Best Sellers</Link></li>
             </ul>
           </div>
@@ -120,8 +120,8 @@ export default function Footer({ storeName = 'Hijab Un Nisa' }: { storeName?: st
             </h4>
             <ul className="space-y-2.5 text-xs text-[#FFFFFF] font-medium">
               <li><a href="https://instagram.com/hijab_un_nisa678" target="_blank" rel="noopener noreferrer" className="hover:text-[#D4AF37] transition-colors">Instagram (@hijab_un_nisa678)</a></li>
-              <li><a href="https://facebook.com" target="_blank" rel="noopener noreferrer" className="hover:text-[#D4AF37] transition-colors">Facebook Official</a></li>
-              <li><a href="https://tiktok.com" target="_blank" rel="noopener noreferrer" className="hover:text-[#D4AF37] transition-colors">TikTok Lookbook</a></li>
+              <li><a href="https://facebook.com" target="_blank" rel="noopener noreferrer" className="hover:text-[#D4AF37] transition-colors">WhatsApp 0330 4099218</a></li>
+              <li><a href="https://tiktok.com" target="_blank" rel="noopener noreferrer" className="hover:text-[#D4AF37] transition-colors">Instagram @hijab_un_nisa678</a></li>
             </ul>
           </div>
         </div>
