@@ -14,7 +14,7 @@ interface HeaderProps {
 }
 
 export default function Header({
-  announcementText = '✦ FREE NATIONWIDE SHIPPING ON ORDERS OVER RS. 5,000 | CASH ON DELIVERY AVAILABLE ✦',
+  announcementText = '✦ WHATSAPP 0330 4099218 | CASH ON DELIVERY AVAILABLE ✦',
   storeName = 'Hijab Un Nisa',
   logoUrl = '/brand/hijab-un-nisa-logo.jpeg',
   categories = [],
@@ -34,22 +34,22 @@ export default function Header({
       <div className="bg-[#F5E5E8] text-[#7A1C2E] text-[11px] font-extrabold py-2.5 overflow-hidden border-b border-[#E8C8CD]/60 relative whitespace-nowrap shadow-xs select-none">
         <div className="flex animate-marquee-scroll whitespace-nowrap">
           <div className="flex items-center gap-10 px-4 uppercase tracking-[0.2em] shrink-0">
-            <span className="flex items-center gap-2"><Truck className="w-3.5 h-3.5 text-[#7A1C2E]" /> FREE NATIONWIDE EXPRESS DELIVERY ON ORDERS OVER RS. 5,000</span>
+            <span className="flex items-center gap-2"><Truck className="w-3.5 h-3.5 text-[#7A1C2E]" /> WHATSAPP 0330 4099218</span>
             <span className="text-[#D4AF37]">✦</span>
             <span className="flex items-center gap-2"><ShieldCheck className="w-3.5 h-3.5 text-[#7A1C2E]" /> CASH ON DELIVERY AVAILABLE ALL OVER PAKISTAN</span>
             <span className="text-[#D4AF37]">✦</span>
-            <span className="flex items-center gap-2"><RotateCcw className="w-3.5 h-3.5 text-[#7A1C2E]" /> 7-DAY EASY RETURN & EXCHANGE GUARANTEE</span>
+            <span className="flex items-center gap-2"><RotateCcw className="w-3.5 h-3.5 text-[#7A1C2E]" /> INSTAGRAM @HIJAB_UN_NISA678 GUARANTEE</span>
             <span className="text-[#D4AF37]">✦</span>
             <span className="flex items-center gap-2"><Sparkles className="w-3.5 h-3.5 text-[#D4AF37]" /> 100% BREATHABLE & ORIGINAL COUTURE FABRICS</span>
             <span className="text-[#D4AF37]">✦</span>
           </div>
           {/* Duplicate block for seamless infinite looping */}
           <div className="flex items-center gap-10 px-4 uppercase tracking-[0.2em] shrink-0">
-            <span className="flex items-center gap-2"><Truck className="w-3.5 h-3.5 text-[#7A1C2E]" /> FREE NATIONWIDE EXPRESS DELIVERY ON ORDERS OVER RS. 5,000</span>
+            <span className="flex items-center gap-2"><Truck className="w-3.5 h-3.5 text-[#7A1C2E]" /> WHATSAPP 0330 4099218</span>
             <span className="text-[#D4AF37]">✦</span>
             <span className="flex items-center gap-2"><ShieldCheck className="w-3.5 h-3.5 text-[#7A1C2E]" /> CASH ON DELIVERY AVAILABLE ALL OVER PAKISTAN</span>
             <span className="text-[#D4AF37]">✦</span>
-            <span className="flex items-center gap-2"><RotateCcw className="w-3.5 h-3.5 text-[#7A1C2E]" /> 7-DAY EASY RETURN & EXCHANGE GUARANTEE</span>
+            <span className="flex items-center gap-2"><RotateCcw className="w-3.5 h-3.5 text-[#7A1C2E]" /> INSTAGRAM @HIJAB_UN_NISA678 GUARANTEE</span>
             <span className="text-[#D4AF37]">✦</span>
             <span className="flex items-center gap-2"><Sparkles className="w-3.5 h-3.5 text-[#D4AF37]" /> 100% BREATHABLE & ORIGINAL COUTURE FABRICS</span>
             <span className="text-[#D4AF37]">✦</span>
@@ -76,7 +76,7 @@ export default function Header({
         {/* Center: BRAND LOGO & TITLE (DEAD CENTER) */}
         <div className="flex justify-center items-center w-2/4 text-center">
           <Link href="/" className="inline-flex flex-col items-center group">
-            <div className="relative h-12 sm:h-14 flex items-center p-1 rounded-sm bg-[#FAF8F5] border border-[#E5D5AB] shadow-xs group-hover:border-[#7A1C2E] transition-colors">
+            <div className="relative h-8 sm:h-9 flex items-center p-1 rounded-sm bg-[#FAF8F5] border border-[#E5D5AB] shadow-xs group-hover:border-[#7A1C2E] transition-colors">
               <img
                 src={logoUrl}
                 alt={storeName}
@@ -91,7 +91,7 @@ export default function Header({
                 {storeName}
               </span>
               <span className="block text-[8px] uppercase tracking-[0.35em] text-[#D4AF37] font-extrabold -mt-0.5">
-                ✦ Modest • Elegant • Timeless ✦
+                
               </span>
             </div>
           </Link>
