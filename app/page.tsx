@@ -126,7 +126,7 @@ export default async function HomePage() {
           <img
             src="/banner/hero-banner.png"
             alt="Hijab Un Nisa Royal Collection Banner"
-            className="w-full h-auto object-cover block group-hover:scale-[1.01] transition-transform duration-700"
+            className="w-full h-[180px] sm:h-[320px] lg:h-[520px] object-cover object-[center_38%] block group-hover:scale-[1.01] transition-transform duration-700"
           />
         </div>
       </section>
