@@ -74,7 +74,7 @@ export default async function HomePage() {
     { name: 'Velvet Maroon', hex: '#7A1C2E', filter: 'maroon' },
   ];
 
-  // Guaranteed Patron Reviews for High Contrast Social Proof
+  // Guaranteed Hijabs for High Contrast Social Proof
   const reviews: any[] = [] as any[]; const unusedReviews = dbReviews.length > 0 ? dbReviews : [
     {
       id: '1',
@@ -131,7 +131,7 @@ export default async function HomePage() {
         </div>
       </section>
 
-      <main className="flex-1 space-y-20 pb-24">
+      <main className="flex-1 space-y-20 pb-24"><ScratchPopup /><LaunchSections />
         {/* 1. Light Pink & Royal Hero Section */}
         <section className="relative bg-gradient-to-b from-[#F5E5E8]/70 via-[#FAF8F5] to-[#FAF8F5] border-b border-[#E8C8CD]/50 overflow-hidden py-16 lg:py-24">
           <div className="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-12 items-center px-4 sm:px-6 lg:px-8">
@@ -382,9 +382,9 @@ export default async function HomePage() {
             <div className="space-y-5">
               <span className="text-xs uppercase tracking-[0.3em] font-extrabold text-[#7A1C2E] flex items-center gap-2">
                 <Gift className="w-4 h-4 text-[#D4AF37]" />
-                <span>ROYAL GIFTING BOXES</span>
+                <span>DEALS</span>
               </span>
-              <h2 className="font-serif text-3xl sm:text-4xl font-bold text-[#7A1C2E]">A Royal Present For Loved Ones</h2>
+              <h2 className="font-serif text-3xl sm:text-4xl font-bold text-[#7A1C2E]">Hijab Deals</h2>
               <p className="text-base text-[#1C2421] font-medium leading-relaxed">
                 Hand-curated modest gift boxes containing silk hijabs, gold-plated hijab pins, and volume scrunchies wrapped in our signature foil-stamped keepsake box.
               </p>
@@ -392,14 +392,14 @@ export default async function HomePage() {
                 href="/collections/accessories?type=gifting"
                 className="inline-block px-8 py-4 bg-[#7A1C2E] text-[#F4E2B2] text-xs font-bold uppercase tracking-[0.25em] hover:bg-[#5F1321] transition-all rounded-xs shadow-md border border-[#D4AF37] hover:scale-105 transform duration-300"
               >
-                EXPLORE GIFT SETS ✦
+                ORDER ON WHATSAPP ✦
               </Link>
             </div>
 
             <div className="grid grid-cols-2 gap-4">
               <div className="aspect-square bg-white p-5 border border-[#E8C8CD] flex flex-col justify-center items-center text-center space-y-2 rounded-xs shadow-xs royal-hover-glow">
                 <Sparkles className="w-7 h-7 text-[#D4AF37]" />
-                <h4 className="font-royal font-bold text-xs text-[#7A1C2E] uppercase tracking-wider">Custom Gift Box</h4>
+                <h4 className="font-royal font-bold text-xs text-[#7A1C2E] uppercase tracking-wider">Wow Deal — Rs 600</h4>
                 <span className="text-xs text-[#1C2421] font-semibold">Foil-Stamped Packaging</span>
               </div>
               <div className="aspect-square bg-white p-5 border border-[#E8C8CD] flex flex-col justify-center items-center text-center space-y-2 rounded-xs shadow-xs royal-hover-glow">
@@ -461,15 +461,15 @@ export default async function HomePage() {
           </div>
         </section>
 
-        {/* 11. PATRON REVIEWS / LOVED BY ROYALTY */}
+        {/* 11. Hijabs / Saudi Georgette · Organic Modal · Silk */}
         <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-8">
           <div className="text-center space-y-2">
             <div className="inline-flex items-center gap-1.5 bg-[#F5E5E8] border border-[#E8C8CD] px-4 py-1 rounded-full text-xs uppercase tracking-[0.25em] font-extrabold text-[#7A1C2E]">
               <Quote className="w-3.5 h-3.5 text-[#7A1C2E]" />
-              <span>Patron Reviews</span>
+              <span>Hijabs</span>
             </div>
             <h2 className="font-serif text-3xl sm:text-4xl lg:text-5xl font-bold text-[#7A1C2E] pt-1">
-              Loved By Royalty
+              Saudi Georgette · Organic Modal · Silk
             </h2>
             <p className="text-sm sm:text-base text-[#1C2421] font-semibold">
               Real words from our cherished community across Pakistan.
