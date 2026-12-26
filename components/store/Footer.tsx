@@ -32,8 +32,8 @@ export default function Footer({ storeName = 'Hijab Un Nisa' }: { storeName?: st
           <div className="flex items-center justify-center gap-3 p-4 bg-[#28161C]/90 rounded-xs border border-[#D4AF37]/30 shadow-sm backdrop-blur-xs">
             <Crown className="w-6 h-6 text-[#D4AF37] flex-shrink-0" />
             <div className="text-left">
-              <h5 className="font-royal text-xs font-bold uppercase tracking-[0.2em] text-[#F4E2B2]">Royal Guarantee</h5>
-              <p className="text-xs text-[#E8D8DA] font-medium">100% Premium Chiffon & Silk Guarantee</p>
+              <h5 className="font-royal text-xs font-bold uppercase tracking-[0.2em] text-[#F4E2B2]">Hijabs</h5>
+              <p className="text-xs text-[#E8D8DA] font-medium">Chiffon Georgette · Saudi Georgette · Organic Modal · Silk</p>
             </div>
           </div>
 
@@ -81,7 +81,7 @@ export default function Footer({ storeName = 'Hijab Un Nisa' }: { storeName?: st
             </p>
 
             <div className="pt-2 text-xs text-[#F4E2B2] space-y-1 font-mono font-bold tracking-wider">
-              <p>Email: care@hijabunnisa.pk</p>
+              <p>WhatsApp: 0330 4099218</p>
               <p>WhatsApp: +92 300 1234567</p>
             </div>
           </div>
@@ -119,7 +119,7 @@ export default function Footer({ storeName = 'Hijab Un Nisa' }: { storeName?: st
               Social Atelier
             </h4>
             <ul className="space-y-2.5 text-xs text-[#FFFFFF] font-medium">
-              <li><a href="https://instagram.com" target="_blank" rel="noopener noreferrer" className="hover:text-[#D4AF37] transition-colors">Instagram (@hijabunnisa)</a></li>
+              <li><a href="https://instagram.com/hijab_un_nisa678" target="_blank" rel="noopener noreferrer" className="hover:text-[#D4AF37] transition-colors">Instagram (@hijabunnisa)</a></li>
               <li><a href="https://facebook.com" target="_blank" rel="noopener noreferrer" className="hover:text-[#D4AF37] transition-colors">Facebook Official</a></li>
               <li><a href="https://tiktok.com" target="_blank" rel="noopener noreferrer" className="hover:text-[#D4AF37] transition-colors">TikTok Lookbook</a></li>
             </ul>
