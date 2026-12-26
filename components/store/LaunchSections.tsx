@@ -9,7 +9,7 @@ const deals = [
   ['Teen Deal', 'Rs 1,499', 'Teen hijab set'],
   ['Family Set', 'Rs 1,999', 'Family hijab set'],
   ['5 Hijab + 5 Niqab', 'Rs 2,000', '5 Hijabs + 5 Niqabs'],
-  ['3 Hijab + 3 Niqab + 2 Scrunchie', 'Rs 1,600', '3 Hijabs + 3 Niqabs + 2 Scrunchies'],['Birthday Deal', 'Rs 1,999', '2 Black Hijab + 2 Cap + 2 Turkish Pin + 1 Round Pin'],
+  ['3 Hijab + 3 Niqab + 2 Scrunchie', 'Rs 1,600', '3 Hijabs + 3 Niqabs + 2 Scrunchies'],['Birthday Deal', 'Rs 1,999', '3 Hijab + 3 Niqab + 1 Cap + 1 Turkish Pin + 2 Scrunchie'],
 ];
 const prices = [
   ['Single Hijab (Chiffon Georgette)', 'Rs 400'],
