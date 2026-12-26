@@ -60,7 +60,7 @@ export default async function HomePage() {
 
   const fabricsList = [
     
-    { name: 'Organic Modal', slug: 'modal', img: '/products/Change_fabric_color_to_mint_202608081505.jpeg' },
+    
     
     { name: 'Chiffon Georgette', slug: 'cotton', img: '/products/Change_scarf_color_to_olive_202608081505.jpeg' },
   ];
@@ -305,7 +305,7 @@ export default async function HomePage() {
                 Graceful Everyday Draping
               </h2>
               <p className="text-base text-[#1C2421] font-medium leading-relaxed">
-                Hand-finished hijabs tailored to drape with weightless elegance. Breathable Georgette chiffon, organic modal, and Egyptian lawn engineered for zero slip and pin-free convenience.
+                Hand-finished hijabs tailored to drape with weightless elegance. Breathable chiffon georgette, printed and leopard hijabs engineered for zero slip and pin-free convenience.
               </p>
               <Link
                 href="/collections/hijabs"
@@ -351,7 +351,7 @@ export default async function HomePage() {
         <section className="bg-[#7A1C2E] text-[#FAF8F5] py-20 border-y border-[#D4AF37]/40 shadow-inner">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
             <div className="space-y-6 text-left">
-              <span className="text-xs uppercase tracking-[0.35em] font-extrabold text-[#F4E2B2]">SAUDI VEIL COUTURE</span>
+              <span className="text-xs uppercase tracking-[0.35em] font-extrabold text-[#F4E2B2]">VEIL COUTURE</span>
               <h2 className="font-serif text-4xl sm:text-5xl font-bold leading-tight text-[#FAF8F5]">
                 Regal Veil & Coverage
               </h2>
@@ -461,7 +461,7 @@ export default async function HomePage() {
           </div>
         </section>
 
-        {/* 11. Hijabs / Saudi Georgette · Organic Modal · Silk */}
+        {/* 11. Hijabs / Chiffon Georgette · Printed · Leopard */}
         <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-8">
           <div className="text-center space-y-2">
             <div className="inline-flex items-center gap-1.5 bg-[#F5E5E8] border border-[#E8C8CD] px-4 py-1 rounded-full text-xs uppercase tracking-[0.25em] font-extrabold text-[#7A1C2E]">
@@ -469,7 +469,7 @@ export default async function HomePage() {
               <span>Hijabs</span>
             </div>
             <h2 className="font-serif text-3xl sm:text-4xl lg:text-5xl font-bold text-[#7A1C2E] pt-1">
-              Saudi Georgette · Organic Modal · Silk
+              Chiffon Georgette · Printed · Leopard
             </h2>
             <p className="text-sm sm:text-base text-[#1C2421] font-semibold">
               WhatsApp: 0330 4099218 · Instagram: @hijab_un_nisa678
