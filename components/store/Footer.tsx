@@ -82,7 +82,7 @@ export default function Footer({ storeName = 'Hijab Un Nisa' }: { storeName?: st
 
             <div className="pt-2 text-xs text-[#F4E2B2] space-y-1 font-mono font-bold tracking-wider">
               <p>WhatsApp: 0330 4099218</p>
-              <p>WhatsApp: +92 300 1234567</p>
+              <p>WhatsApp: 0330 4099218</p>
             </div>
           </div>
 
@@ -119,7 +119,7 @@ export default function Footer({ storeName = 'Hijab Un Nisa' }: { storeName?: st
               Social Atelier
             </h4>
             <ul className="space-y-2.5 text-xs text-[#FFFFFF] font-medium">
-              <li><a href="https://instagram.com/hijab_un_nisa678" target="_blank" rel="noopener noreferrer" className="hover:text-[#D4AF37] transition-colors">Instagram (@hijabunnisa)</a></li>
+              <li><a href="https://instagram.com/hijab_un_nisa678" target="_blank" rel="noopener noreferrer" className="hover:text-[#D4AF37] transition-colors">Instagram (@hijab_un_nisa678)</a></li>
               <li><a href="https://facebook.com" target="_blank" rel="noopener noreferrer" className="hover:text-[#D4AF37] transition-colors">Facebook Official</a></li>
               <li><a href="https://tiktok.com" target="_blank" rel="noopener noreferrer" className="hover:text-[#D4AF37] transition-colors">TikTok Lookbook</a></li>
             </ul>
