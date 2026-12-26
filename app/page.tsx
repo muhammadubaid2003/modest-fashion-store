@@ -121,7 +121,7 @@ export default async function HomePage() {
       />
 
       {/* TOP HERO PROMOTIONAL BANNER UNDER NAVIGATION - 100% FULL WIDTH EDGE-TO-EDGE */}
-      <section className="hidden">
+      <section className="w-full overflow-hidden border-b-2 border-[#E8C8CD]">
         <div className="w-full relative overflow-hidden group">
           <img
             src="/banner/hero-banner.png"
