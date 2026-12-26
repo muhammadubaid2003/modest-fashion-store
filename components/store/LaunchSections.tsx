@@ -9,7 +9,7 @@ const deals = [
   ['Teen Deal', 'Rs 1,499', 'Teen hijab set'],
   ['Family Set', 'Rs 1,999', 'Family hijab set'],
   ['5 Hijab + 5 Niqab', 'Rs 2,000', '5 Hijabs + 5 Niqabs'],
-  ['3 Hijab + 3 Niqab + 2 Scrunchie', 'Rs 1,600', '3 Hijabs + 3 Niqabs + 2 Scrunchies'],['Birthday Deal', 'Rs 1,999', '3 Hijab + 3 Niqab + 1 Cap + 1 Turkish Pin + 2 Scrunchie'],
+  ['3 Hijab + 3 Niqab + 2 Scrunchie', 'Rs 1,600', '3 Hijabs + 3 Niqabs + 2 Scrunchies'],['Birthday Deal', 'Rs 1,999', '2 Black Hijab + 2 Cap + 2 Turkish Pin + 1 Round Pin'],
 ];
 const prices = [
   ['Single Hijab (Chiffon Georgette)', 'Rs 400'],
@@ -120,7 +120,7 @@ export default function LaunchSections() {
           <article key={name} style={{border:'1px solid #ead9dc',borderRadius:16,padding:18,background:'#fffaf5'}}>
             <h3 style={{margin:'0 0 6px'}}>{name}</h3><p style={{margin:'0 0 6px'}}>{desc}</p>
             <p style={{fontSize:22,fontWeight:700,margin:'0 0 12px'}}>{price}</p>
-            <a href={WA + '?text=' + encodeURIComponent('I want to order: ' + name + ' (' + price + ')')} target='_blank' rel='noreferrer'>Order on WhatsApp</a>
+            <a href={WA + '?text=' + encodeURIComponent('I want to order: ' + name + (name === 'Birthday Deal' ? ' (' + desc + ')' : '') + ' (' + price + ')')} target='_blank' rel='noreferrer'>Order on WhatsApp</a>
           </article>
         ))}
       </div>
