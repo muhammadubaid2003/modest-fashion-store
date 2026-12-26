@@ -34,7 +34,7 @@ export default function CheckoutPage() {
   const [couponError, setCouponError] = useState<string | null>(null);
   const [validatingCoupon, setValidatingCoupon] = useState(false);
 
-  const freeShippingThreshold = 3000;
+  const freeShippingThreshold = 999999999;
   const shippingFee = cartSubtotal >= freeShippingThreshold ? 0 : 200;
   const totalAmount = Math.max(0, cartSubtotal - discountAmount + shippingFee);
 
