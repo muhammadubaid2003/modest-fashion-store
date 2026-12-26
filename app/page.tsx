@@ -54,7 +54,7 @@ export default async function HomePage() {
   const storeName = settings.store_name || 'Hijab Un Nisa';
   const logoUrl = settings.logo_url || '/brand/hijab-un-nisa-logo.jpeg';
   const heroHeading = 'Hijabs';
-  const heroSubtitle =
+  const heroSubtitle = ''; const unusedHeroSubtitle = settings.hero_subtitle ||
     '' ||
     '';
 
@@ -105,7 +105,7 @@ export default async function HomePage() {
     },
   ];
 
-  const whatsappNumber = '923304099218' || '923304099218';
+  const whatsappNumber = '923304099218';
   const cleanWaNum = whatsappNumber.replace(/[^0-9]/g, '');
   const formattedWaNum = cleanWaNum.startsWith('92') ? cleanWaNum : '92' + cleanWaNum.replace(/^0/, '');
   const waDiscountText = encodeURIComponent("Assalamu Alaikum! I would like to join the Royal Private List and receive my 10% welcome discount code.");
