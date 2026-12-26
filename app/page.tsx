@@ -386,7 +386,7 @@ export default async function HomePage() {
               </span>
               <h2 className="font-serif text-3xl sm:text-4xl font-bold text-[#7A1C2E]">Hijab Deals</h2>
               <p className="text-base text-[#1C2421] font-medium leading-relaxed">
-                Hand-curated modest gift boxes containing silk hijabs, gold-plated hijab pins, and volume scrunchies wrapped in our signature foil-stamped keepsake box.
+                Wow Deal Rs 600 · Starter Rs 999 · December Rs 1,199 · Teen Rs 1,499 · Family Set Rs 1,999. Order on WhatsApp: 0330 4099218.
               </p>
               <Link
                 href="/collections/accessories?type=gifting"
@@ -400,12 +400,12 @@ export default async function HomePage() {
               <div className="aspect-square bg-white p-5 border border-[#E8C8CD] flex flex-col justify-center items-center text-center space-y-2 rounded-xs shadow-xs royal-hover-glow">
                 <Sparkles className="w-7 h-7 text-[#D4AF37]" />
                 <h4 className="font-royal font-bold text-xs text-[#7A1C2E] uppercase tracking-wider">Wow Deal — Rs 600</h4>
-                <span className="text-xs text-[#1C2421] font-semibold">Foil-Stamped Packaging</span>
+                <span className="text-xs text-[#1C2421] font-semibold">1 Hijab + 1 Niqab + 1 Ball Pin packet + 1 Scrunchie</span>
               </div>
               <div className="aspect-square bg-white p-5 border border-[#E8C8CD] flex flex-col justify-center items-center text-center space-y-2 rounded-xs shadow-xs royal-hover-glow">
                 <Crown className="w-7 h-7 text-[#7A1C2E]" />
-                <h4 className="font-royal font-bold text-xs text-[#7A1C2E] uppercase tracking-wider">Gold Magnets</h4>
-                <span className="text-xs text-[#1C2421] font-semibold">No-Snag Ultra Hold</span>
+                <h4 className="font-royal font-bold text-xs text-[#7A1C2E] uppercase tracking-wider">MAGNET PIN — RS 350</h4>
+                <span className="text-xs text-[#1C2421] font-semibold">Ball Pins: Golden / Black / Multi</span>
               </div>
             </div>
           </div>
@@ -472,7 +472,7 @@ export default async function HomePage() {
               Saudi Georgette · Organic Modal · Silk
             </h2>
             <p className="text-sm sm:text-base text-[#1C2421] font-semibold">
-              Real words from our cherished community across Pakistan.
+              WhatsApp: 0330 4099218 · Instagram: @hijab_un_nisa678
             </p>
           </div>
 
