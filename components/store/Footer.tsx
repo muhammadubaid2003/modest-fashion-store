@@ -33,7 +33,7 @@ export default function Footer({ storeName = 'Hijab Un Nisa' }: { storeName?: st
             <Crown className="w-6 h-6 text-[#D4AF37] flex-shrink-0" />
             <div className="text-left">
               <h5 className="font-royal text-xs font-bold uppercase tracking-[0.2em] text-[#F4E2B2]">Hijabs</h5>
-              <p className="text-xs text-[#E8D8DA] font-medium">Chiffon Georgette · Saudi Georgette · Organic Modal · Silk</p>
+              <p className="text-xs text-[#E8D8DA] font-medium">Chiffon Georgette · Printed · Leopard · Premium Chiffon</p>
             </div>
           </div>
 
@@ -77,7 +77,7 @@ export default function Footer({ storeName = 'Hijab Un Nisa' }: { storeName?: st
             </div>
 
             <p className="text-xs text-[#E8D8DA] leading-relaxed max-w-sm font-light">
-              Hijabs, niqabs and accessories. Saudi Georgette, Organic Modal, Silk and Chiffon Georgette. 
+              Hijabs, niqabs and accessories. Chiffon Georgette, Printed, Leopard and Premium Chiffon. 
             </p>
 
             <div className="pt-2 text-xs text-[#F4E2B2] space-y-1 font-mono font-bold tracking-wider">
@@ -94,7 +94,7 @@ export default function Footer({ storeName = 'Hijab Un Nisa' }: { storeName?: st
             <ul className="space-y-2.5 text-xs text-[#FFFFFF] font-medium">
               <li><Link href="/collections/all?newArrival=true" className="hover:text-[#D4AF37] transition-colors flex items-center gap-1.5"><Sparkles className="w-3 h-3 text-[#D4AF37]" /> New Arrivals</Link></li>
               <li><Link href="/collections/hijabs" className="hover:text-[#D4AF37] transition-colors">Chiffon Hijabs</Link></li>
-              <li><Link href="/collections/niqabs" className="hover:text-[#D4AF37] transition-colors">Saudi Niqab Veil</Link></li>
+              <li><Link href="/collections/niqabs" className="hover:text-[#D4AF37] transition-colors">Niqab Veil</Link></li>
               <li><Link href="/collections/accessories" className="hover:text-[#D4AF37] transition-colors">Hijab Pins & Magnets</Link></li>
               <li><Link href="/collections/all?bestSeller=true" className="hover:text-[#D4AF37] transition-colors">Best Sellers</Link></li>
             </ul>
@@ -108,7 +108,7 @@ export default function Footer({ storeName = 'Hijab Un Nisa' }: { storeName?: st
             <ul className="space-y-2.5 text-xs text-[#FFFFFF] font-medium">
               <li><Link href="/track-order" className="hover:text-[#D4AF37] transition-colors">Track Order</Link></li>
               <li><Link href="/account/returns/new" className="hover:text-[#D4AF37] transition-colors">Exchange Policy</Link></li>
-              <li><Link href="/collections/hijabs" className="hover:text-[#D4AF37] transition-colors">Silk & Chiffon Care</Link></li>
+              <li><Link href="/collections/hijabs" className="hover:text-[#D4AF37] transition-colors">Chiffon Care</Link></li>
               <li><Link href="/account" className="hover:text-[#D4AF37] transition-colors">Account Login</Link></li>
             </ul>
           </div>
