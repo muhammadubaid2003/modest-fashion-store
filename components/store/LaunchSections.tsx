@@ -75,9 +75,6 @@ export default function LaunchSections() {
         <CollectionCard href='#niqab' title='Niqab' desc='1 Product' image={img('camel')} />
         <CollectionCard href='#caps' title='Caps' desc='1 Product' image={img('olive')} />
         <CollectionCard href='#premium-chiffon' title='Premium Chiffon' desc='1 Product' image={img('mauve')} />
-        <CollectionCard href='#saudi-georgette-series' title='Saudi Georgette' desc='1 Product' image={img('camel')} />
-        <CollectionCard href='#organic-modal-series' title='Organic Modal' desc='1 Product' image={img('pink')} />
-        <CollectionCard href='#silk-series' title='Silk Series' desc='1 Product' image={img('lavender')} />
       </div>
 
       <section id='trending' style={{marginTop:72,scrollMarginTop:120}}>
@@ -107,7 +104,7 @@ export default function LaunchSections() {
         </div>
       </section>
 
-      <section id='hijab-series' style={{marginTop:56,scrollMarginTop:120}}><h3 style={{textAlign:'center',fontSize:30}}>Saudi Georgette, Organic Modal &amp; Silk Series</h3><div style={grid}><ItemCard id='saudi-georgette-series' title='Saudi Georgette Series' desc='Saudi Georgette hijab series.' image={img('camel')} /><ItemCard id='organic-modal-series' title='Organic Modal Series' desc='Organic Modal hijab series.' image={img('pink')} /><ItemCard id='silk-series' title='Silk Series' desc='Silk hijab series.' image={img('lavender')} /></div></section><section id='niqab' style={{marginTop:56,scrollMarginTop:120}}>
+      <section id='niqab' style={{marginTop:56,scrollMarginTop:120}}>
         <h3 style={{textAlign:'center',fontSize:30}}>Niqab</h3>
         <div style={grid}>
           <ItemCard id='niqab-collection' title='Niqab' desc='Modest niqab collection.' image={img('camel')} />
