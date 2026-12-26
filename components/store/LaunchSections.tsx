@@ -3,8 +3,8 @@ import { useEffect, useState } from 'react';
 
 const WA = 'https://wa.me/923304099218';
 const series = [
-  { name: 'Saudi Georgette Series', fabric: 'Chiffon Georgette', img: '/products/saudi-georgette/saudi-georgette-1.jpeg' },
-  { name: 'Organic Modal Series', fabric: 'Organic Modal', img: '/products/organic-modal/organic-modal-1.jpeg' },
+  { name: 'Saudi Georgette Series', fabric: 'Chiffon Georgette', img: 'https://images.unsplash.com/photo-1595777457583-95e059d581b8?w=800&q=80' },
+  { name: 'Organic Modal Series', fabric: 'Organic Modal', img: 'https://images.unsplash.com/photo-1583391733956-3750e0ff4e8b?w=800&q=80' },
   { name: 'Silk Series', fabric: 'Silk', img: 'https://images.unsplash.com/photo-1583391733956-3750e0ff4e8b?w=800&q=80' },
 ];
 const deals = [
