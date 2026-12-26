@@ -2,7 +2,7 @@ import Link from 'next/link';
 import { prisma } from '@/lib/prisma';
 import { getSettingsMap } from '@/actions/settingsActions';
 import Header from '@/components/store/Header';
-import Footer from '@/components/store/Footer';
+import Footer from '@/components/store/Footer'; import LaunchSections, { ScratchPopup } from '@/components/store/LaunchSections';
 import ProductCard from '@/components/store/ProductCard';
 import WhatsAppButton from '@/components/store/WhatsAppButton';
 import {
@@ -53,16 +53,16 @@ export default async function HomePage() {
 
   const storeName = settings.store_name || 'Hijab Un Nisa';
   const logoUrl = settings.logo_url || '/brand/hijab-un-nisa-logo.jpeg';
-  const heroHeading = settings.hero_title || 'Modesty, Made Royal.';
+  const heroHeading = 'Hijabs';
   const heroSubtitle =
-    settings.hero_subtitle ||
-    'Haute couture hijabs and Saudi niqab veil essentials created for timeless royal elegance.';
+    '' ||
+    '';
 
   const fabricsList = [
-    { name: 'Royal Chiffon', slug: 'chiffon', img: '/products/Change_scarf_color_to_pink_202608081505.jpeg' },
+    { name: 'Saudi Georgette', slug: 'chiffon', img: '/products/Change_scarf_color_to_pink_202608081505.jpeg' },
     { name: 'Organic Modal', slug: 'modal', img: '/products/Change_fabric_color_to_mint_202608081505.jpeg' },
-    { name: 'Luxury Jersey', slug: 'jersey', img: '/products/Change_scarf_color_to_grey_202608081505.jpeg' },
-    { name: 'Egyptian Cotton', slug: 'cotton', img: '/products/Change_scarf_color_to_olive_202608081505.jpeg' },
+    { name: 'Silk', slug: 'jersey', img: '/products/Change_scarf_color_to_grey_202608081505.jpeg' },
+    { name: 'Chiffon Georgette', slug: 'cotton', img: '/products/Change_scarf_color_to_olive_202608081505.jpeg' },
   ];
 
   const colorSwatches = [
@@ -75,7 +75,7 @@ export default async function HomePage() {
   ];
 
   // Guaranteed Patron Reviews for High Contrast Social Proof
-  const reviews = dbReviews.length > 0 ? dbReviews : [
+  const reviews: any[] = [] as any[]; const unusedReviews = dbReviews.length > 0 ? dbReviews : [
     {
       id: '1',
       rating: 5,
@@ -105,7 +105,7 @@ export default async function HomePage() {
     },
   ];
 
-  const whatsappNumber = settings.whatsapp_number || '923001234567';
+  const whatsappNumber = '923304099218' || '923304099218';
   const cleanWaNum = whatsappNumber.replace(/[^0-9]/g, '');
   const formattedWaNum = cleanWaNum.startsWith('92') ? cleanWaNum : '92' + cleanWaNum.replace(/^0/, '');
   const waDiscountText = encodeURIComponent("Assalamu Alaikum! I would like to join the Royal Private List and receive my 10% welcome discount code.");
@@ -114,14 +114,14 @@ export default async function HomePage() {
   return (
     <div className="min-h-screen flex flex-col bg-[#FAF8F5] text-[#1C2421] font-sans scroll-smooth">
       <Header
-        announcementText={settings.announcement_text}
+        announcementText={'HIJABS · WhatsApp 0330 4099218 · Instagram @hijab_un_nisa678'}
         storeName={storeName}
         logoUrl={logoUrl}
         categories={categories}
       />
 
       {/* TOP HERO PROMOTIONAL BANNER UNDER NAVIGATION - 100% FULL WIDTH EDGE-TO-EDGE */}
-      <section className="w-full overflow-hidden border-b-2 border-[#E8C8CD]">
+      <section className="hidden">
         <div className="w-full relative overflow-hidden group">
           <img
             src="/banner/hero-banner.png"
@@ -138,7 +138,7 @@ export default async function HomePage() {
             <div className="lg:col-span-5 space-y-6 text-center lg:text-left z-10 animate-fade-in-up">
               <div className="inline-flex items-center gap-2 px-4 py-1.5 bg-[#F5E5E8] border border-[#E8C8CD] rounded-full text-[11px] font-bold text-[#7A1C2E] tracking-[0.25em] uppercase shadow-xs">
                 <Crown className="w-3.5 h-3.5 text-[#D4AF37]" />
-                <span>HIJAB UN NISA COUTURE</span>
+                <span>HIJABS</span>
               </div>
 
               <h1 className="font-serif text-4xl sm:text-5xl lg:text-6xl font-normal text-[#7A1C2E] leading-[1.1] tracking-tight">
@@ -192,8 +192,8 @@ export default async function HomePage() {
             <div className="flex items-center gap-3.5 p-2 transition-transform duration-300 hover:-translate-y-1">
               <Truck className="w-7 h-7 text-[#7A1C2E] flex-shrink-0" />
               <div>
-                <h4 className="font-royal font-bold text-xs uppercase tracking-wider text-[#7A1C2E]">Nationwide Express</h4>
-                <p className="text-xs text-[#1C2421] font-medium">Express delivery across Pakistan</p>
+                <h4 className="font-royal font-bold text-xs uppercase tracking-wider text-[#7A1C2E]">WhatsApp Orders</h4>
+                <p className="text-xs text-[#1C2421] font-medium">0330 4099218</p>
               </div>
             </div>
 
@@ -208,8 +208,8 @@ export default async function HomePage() {
             <div className="flex items-center gap-3.5 p-2 transition-transform duration-300 hover:-translate-y-1">
               <RotateCcw className="w-7 h-7 text-[#7A1C2E] flex-shrink-0" />
               <div>
-                <h4 className="font-royal font-bold text-xs uppercase tracking-wider text-[#7A1C2E]">7-Day Easy Exchange</h4>
-                <p className="text-xs text-[#1C2421] font-medium">Hassle-free exchange guarantee</p>
+                <h4 className="font-royal font-bold text-xs uppercase tracking-wider text-[#7A1C2E]">Instagram</h4>
+                <p className="text-xs text-[#1C2421] font-medium">@hijab_un_nisa678</p>
               </div>
             </div>
 
@@ -590,7 +590,7 @@ export default async function HomePage() {
 
       <Footer storeName={storeName} />
       <WhatsAppButton
-        number={settings.whatsapp_number}
+        number={'923304099218'}
         defaultMessage={settings.whatsapp_message}
         enabled={settings.whatsapp_enabled !== 'false'}
       />
