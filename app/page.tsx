@@ -59,9 +59,9 @@ export default async function HomePage() {
     '';
 
   const fabricsList = [
-    { name: 'Saudi Georgette', slug: 'chiffon', img: '/products/Change_scarf_color_to_pink_202608081505.jpeg' },
+    
     { name: 'Organic Modal', slug: 'modal', img: '/products/Change_fabric_color_to_mint_202608081505.jpeg' },
-    { name: 'Silk', slug: 'jersey', img: '/products/Change_scarf_color_to_grey_202608081505.jpeg' },
+    
     { name: 'Chiffon Georgette', slug: 'cotton', img: '/products/Change_scarf_color_to_olive_202608081505.jpeg' },
   ];
 
@@ -88,8 +88,8 @@ export default async function HomePage() {
     {
       id: '2',
       rating: 5,
-      title: 'Saudi Niqab Breathability Perfection',
-      comment: 'Finally found an authentic breathable Saudi niqab in Pakistan. Extremely lightweight, completely opaque, and comfortable for daily wear.',
+      title: 'Niqab Breathability Perfection',
+      comment: 'Finally found an authentic breathable Niqab in Pakistan. Extremely lightweight, completely opaque, and comfortable for daily wear.',
       customerName: 'Amina Siddiqui',
       city: 'Karachi',
       isVerifiedPurchase: true,
@@ -176,7 +176,7 @@ export default async function HomePage() {
               <div className="absolute bottom-4 left-4 right-4 bg-[#F5E5E8]/98 backdrop-blur-md p-5 border border-[#E8C8CD] flex justify-between items-center rounded-xs shadow-xl">
                 <div>
                   <p className="font-royal text-sm font-bold text-[#7A1C2E] tracking-wider uppercase">Royal Hijab & Niqab Collection</p>
-                  <p className="text-xs text-[#1C2421] font-medium">Non-Slip Saudi Georgette, Organic Modal & Silk</p>
+                  <p className="text-xs text-[#1C2421] font-medium">Non-Slip Chiffon Georgette, Printed & Leopard</p>
                 </div>
                 <Link href="/collections/hijabs" className="text-xs font-extrabold uppercase tracking-[0.2em] text-[#7A1C2E] hover:underline flex items-center gap-1">
                   Discover ✦
@@ -356,13 +356,13 @@ export default async function HomePage() {
                 Regal Veil & Coverage
               </h2>
               <p className="text-base text-[#F4E2B2] font-medium leading-relaxed">
-                Breathable Saudi niqabs designed for all-day comfort. Crafted with lightweight skin-touch microfiber for absolute opacity and smooth air passage.
+                Breathable Niqabs designed for all-day comfort. Crafted with lightweight skin-touch microfiber for absolute opacity and smooth air passage.
               </p>
               <Link
                 href="/collections/niqabs"
                 className="inline-block px-9 py-4 bg-[#F5E5E8] text-[#7A1C2E] font-bold text-xs uppercase tracking-[0.25em] hover:bg-[#E8C8CD] transition-all rounded-xs shadow-md border border-[#E8C8CD] hover:scale-105 transform duration-300"
               >
-                DISCOVER SAUDI NIQABS
+                DISCOVER NIQABS
               </Link>
             </div>
 
