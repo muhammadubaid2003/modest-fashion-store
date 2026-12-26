@@ -9,7 +9,7 @@ const deals = [
   ['Teen Deal', 'Rs 1,499', 'Teen hijab set'],
   ['Family Set', 'Rs 1,999', 'Family hijab set'],
   ['5 Hijab + 5 Niqab', 'Rs 2,000', '5 Hijabs + 5 Niqabs'],
-  ['3 Hijab + 3 Niqab + 2 Scrunchie', 'Rs 1,600', '3 Hijabs + 3 Niqabs + 2 Scrunchies'],
+  ['3 Hijab + 3 Niqab + 2 Scrunchie', 'Rs 1,600', '3 Hijabs + 3 Niqabs + 2 Scrunchies'],['Birthday Deal', 'Rs 1,999', '3 Hijab + 3 Niqab + 1 Cap + 1 Turkish Pin + 2 Scrunchie'],
 ];
 const prices = [
   ['Single Hijab (Chiffon Georgette)', 'Rs 400'],
@@ -74,7 +74,7 @@ export default function LaunchSections() {
           <CollectionCard href='#chiffon-hijab' title='Chiffon Hijab' desc='Premium Chiffon & Chiffon Georgette' image={img('pink')} />
           <CollectionCard href='#leopard-hijab' title='Leopard Hijab' desc='Leopard Monochrome Fabric' image={img('tan')} price='Rs 600' />
           <CollectionCard href='#printed-hijab' title='Printed Hijab' desc='Printed hijab collection' image={img('lavender')} price='Rs 699' />
-          <CollectionCard href='#premium-chiffon' title='Premium Chiffon Hijab' desc='Premium Chiffon portion' image={img('mauve')} />
+          <CollectionCard href='#premium-chiffon' title='Premium Chiffon Hijab' desc='Premium Chiffon portion' image={img('mauve')} /><CollectionCard href='#saudi-georgette-series' title='Saudi Georgette Series' desc='Saudi Georgette hijab series' image={img('camel')} /><CollectionCard href='#organic-modal-series' title='Organic Modal Series' desc='Organic Modal hijab series' image={img('pink')} /><CollectionCard href='#silk-series' title='Silk Series' desc='Silk hijab series' image={img('lavender')} />
         </div>
         <div id='chiffon-hijab' style={{marginTop:36,scrollMarginTop:120}}>
           <h4 style={{textAlign:'center',fontSize:26}}>Chiffon Hijab</h4>
@@ -89,7 +89,7 @@ export default function LaunchSections() {
         </div>
       </section>
 
-      <section id='niqab' style={{marginTop:56,scrollMarginTop:120}}>
+      <section id='hijab-series' style={{marginTop:56,scrollMarginTop:120}}><h3 style={{textAlign:'center',fontSize:30}}>Saudi Georgette, Organic Modal & Silk Series</h3><div style={grid}><ItemCard id='saudi-georgette-series' title='Saudi Georgette Series' desc='Saudi Georgette hijab series.' image={img('camel')} /><ItemCard id='organic-modal-series' title='Organic Modal Series' desc='Organic Modal hijab series.' image={img('pink')} /><ItemCard id='silk-series' title='Silk Series' desc='Silk hijab series.' image={img('lavender')} /></div></section><section id='niqab' style={{marginTop:56,scrollMarginTop:120}}>
         <h3 style={{textAlign:'center',fontSize:30}}>Niqab</h3>
         <div style={grid}>
           <ItemCard id='niqab-collection' title='Niqab' desc='Modest niqab collection.' image={img('camel')} />
