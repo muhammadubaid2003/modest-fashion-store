@@ -84,8 +84,8 @@ async function main() {
       catSlug: 'hijabs',
       prefix: 'Chiffon Scarf - ',
       typeLabel: 'Chiffon Scarf',
-      basePrice: 1290,
-      salePrice: 1190,
+      basePrice: 400,
+      salePrice: 400,
       fabric: 'Premium Georgette Chiffon',
     },
     {
