@@ -126,7 +126,7 @@ export default function ProductReviewsSection({ productId, reviews }: ProductRev
               required
               value={title}
               onChange={(e) => setTitle(e.target.value)}
-              placeholder="e.g. Unmatched Royal Silk Fabric"
+              placeholder="e.g. Unmatched chiffon georgette Fabric"
               className="w-full px-3 py-2 bg-[#FAF8F5] border border-[#E5D5AB] text-xs text-[#0B1713] focus:outline-none focus:border-[#D4AF37] rounded-xs"
             />
           </div>
