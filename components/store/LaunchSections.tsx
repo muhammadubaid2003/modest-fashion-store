@@ -2,11 +2,6 @@
 import { useEffect, useState } from 'react';
 
 const WA = 'https://wa.me/923304099218';
-const series = [
-  { name: 'Saudi Georgette Series', fabric: 'Chiffon Georgette', img: 'https://images.unsplash.com/photo-1595777457583-95e059d581b8?w=800&q=80' },
-  { name: 'Organic Modal Series', fabric: 'Organic Modal', img: 'https://images.unsplash.com/photo-1583391733956-3750e0ff4e8b?w=800&q=80' },
-  { name: 'Silk Series', fabric: 'Silk', img: 'https://images.unsplash.com/photo-1583391733956-3750e0ff4e8b?w=800&q=80' },
-];
 const deals = [
   ['Wow Deal', 'Rs 600', '1 Hijab + 1 Niqab + 1 Ball Pin packet + 1 Scrunchie'],
   ['Starter Deal', 'Rs 999', 'Starter hijab set'],
@@ -25,6 +20,17 @@ const prices = [
   ['Magnet Pin', 'Rs 350'],
   ['Ball Pins', 'Golden / Black / Multi'],
 ];
+const img = (color: string) => `/products/Change_scarf_color_to_${color}_202608081505.jpeg`;
+const card = {border:'1px solid #ead9dc',borderRadius:16,overflow:'hidden',background:'#fff',scrollMarginTop:130} as const;
+const grid = {display:'grid',gridTemplateColumns:'repeat(auto-fit,minmax(240px,1fr))',gap:20} as const;
+const order = (name: string, price?: string) => WA + '?text=' + encodeURIComponent('I want to order: ' + name + (price ? ' (' + price + ')' : ''));
+
+function CollectionCard({href,title,desc,image,price}:{href:string;title:string;desc:string;image:string;price?:string}) {
+  return <a href={href} style={{...card,display:'block',textDecoration:'none',color:'inherit'}}>{/* eslint-disable-next-line @next/next/no-img-element */}<img src={image} alt={title} style={{width:'100%',height:300,objectFit:'cover',display:'block'}} /><div style={{padding:16}}><h3 style={{margin:'0 0 6px'}}>{title}</h3><p style={{margin:0}}>{desc}</p>{price && <p style={{fontSize:20,fontWeight:700,margin:'8px 0 0'}}>{price}</p>}</div></a>;
+}
+function ItemCard({id,title,desc,image,price}:{id:string;title:string;desc:string;image?:string;price?:string}) {
+  return <article id={id} style={card}>{image && <>{/* eslint-disable-next-line @next/next/no-img-element */}<img src={image} alt={title} style={{width:'100%',height:280,objectFit:'cover',display:'block'}} /></>}<div style={{padding:16}}><h4 style={{margin:'0 0 6px',fontSize:22}}>{title}</h4><p style={{margin:'0 0 8px'}}>{desc}</p>{price && <p style={{fontSize:22,fontWeight:700,margin:'0 0 12px'}}>{price}</p>}<a href={order(title,price)} target='_blank' rel='noreferrer'>Order on WhatsApp</a></div></article>;
+}
 
 export function ScratchPopup() {
   const [open, setOpen] = useState(false);
@@ -55,18 +61,59 @@ export function LoyaltyDots() {
 
 export default function LaunchSections() {
   return (
-    <section style={{maxWidth:1200,margin:'0 auto',padding:'48px 20px'}}>
-      <h2 style={{textAlign:'center',fontSize:34}}>Hijab Series</h2>
-      <div style={{display:'grid',gridTemplateColumns:'repeat(auto-fit,minmax(240px,1fr))',gap:20}}>
-        {series.map(s => (
-          <article key={s.name} style={{border:'1px solid #ead9dc',borderRadius:16,overflow:'hidden',background:'#fff'}}>
-            {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img src={s.img} alt={s.name} style={{width:'100%',height:300,objectFit:'cover'}} />
-            <div style={{padding:16}}><h3 style={{margin:'0 0 6px'}}>{s.name}</h3><p style={{margin:0}}>{s.fabric}</p></div>
-          </article>
-        ))}
+    <section id='our-collection' style={{maxWidth:1200,margin:'0 auto',padding:'48px 20px',scrollMarginTop:120}}>
+      <h2 style={{textAlign:'center',fontSize:34}}>Our Collection</h2>
+      <div style={grid}>
+        <CollectionCard href='#hijab' title='Hijab' desc='Chiffon, Leopard, Printed & Premium Chiffon Hijab' image={img('mauve')} />
+        <CollectionCard href='#niqab' title='Niqab' desc='Modest niqab collection' image={img('camel')} />
       </div>
-      <p style={{textAlign:'center',marginTop:18}}>Normal hijab fabric: Chiffon Georgette · Leopard: Leopard Monochrome Fabric</p>
+
+      <section id='hijab' style={{marginTop:56,scrollMarginTop:120}}>
+        <h3 style={{textAlign:'center',fontSize:30}}>Hijab</h3>
+        <div style={grid}>
+          <CollectionCard href='#chiffon-hijab' title='Chiffon Hijab' desc='Premium Chiffon & Chiffon Georgette' image={img('pink')} />
+          <CollectionCard href='#leopard-hijab' title='Leopard Hijab' desc='Leopard Monochrome Fabric' image={img('tan')} price='Rs 600' />
+          <CollectionCard href='#printed-hijab' title='Printed Hijab' desc='Printed hijab collection' image={img('lavender')} price='Rs 699' />
+          <CollectionCard href='#premium-chiffon' title='Premium Chiffon Hijab' desc='Premium Chiffon portion' image={img('mauve')} />
+        </div>
+        <div id='chiffon-hijab' style={{marginTop:36,scrollMarginTop:120}}>
+          <h4 style={{textAlign:'center',fontSize:26}}>Chiffon Hijab</h4>
+          <div style={grid}>
+            <ItemCard id='premium-chiffon' title='Premium Chiffon' desc='Premium Chiffon portion of the Chiffon Hijab collection.' image={img('mauve')} />
+            <ItemCard id='chiffon-georgette' title='Chiffon Georgette' desc='Single Hijab (Chiffon Georgette). Normal hijab fabric: Chiffon Georgette.' image={img('pink')} price='Rs 400' />
+          </div>
+        </div>
+        <div style={{...grid,marginTop:20}}>
+          <ItemCard id='leopard-hijab' title='Leopard Hijab' desc='Leopard: Leopard Monochrome Fabric.' image={img('tan')} price='Rs 600' />
+          <ItemCard id='printed-hijab' title='Printed Hijab' desc='Printed hijab collection.' image={img('lavender')} price='Rs 699' />
+        </div>
+      </section>
+
+      <section id='niqab' style={{marginTop:56,scrollMarginTop:120}}>
+        <h3 style={{textAlign:'center',fontSize:30}}>Niqab</h3>
+        <div style={grid}>
+          <ItemCard id='niqab-collection' title='Niqab' desc='Modest niqab collection.' image={img('camel')} />
+        </div>
+        <p style={{textAlign:'center',marginTop:16}}><a href='/collections/niqabs'>Shop Niqabs</a></p>
+      </section>
+
+      <section id='accessories' style={{marginTop:56,scrollMarginTop:120}}>
+        <h3 style={{textAlign:'center',fontSize:30}}>Accessories</h3>
+        <div style={grid}>
+          <ItemCard id='turkish-pin' title='Turkish Pin' desc='Hijab pin accessory.' price='Rs 100' />
+          <ItemCard id='magnet-pin' title='Magnet Pin' desc='Magnetic hijab pin accessory.' price='Rs 350' />
+          <ItemCard id='ball-pins' title='Ball Pins' desc='Golden / Black / Multi' />
+          <ItemCard id='round-pin-wheel' title='Round Pin / Pin Wheel' desc='Round pin wheel accessory.' />
+        </div>
+      </section>
+
+      <section id='caps' style={{marginTop:56,scrollMarginTop:120}}>
+        <h3 style={{textAlign:'center',fontSize:30}}>Caps</h3>
+        <div style={grid}>
+          <ItemCard id='hijab-cap' title='Hijab Cap' desc='Hijab cap / undercap.' image={img('olive')} price='Rs 150' />
+        </div>
+      </section>
+
       <h2 style={{textAlign:'center',fontSize:34,marginTop:48}}>Deals</h2>
       <div style={{display:'grid',gridTemplateColumns:'repeat(auto-fit,minmax(240px,1fr))',gap:16}}>
         {deals.map(([name,price,desc]) => (
