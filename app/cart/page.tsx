@@ -3,13 +3,13 @@
 import Link from 'next/link';
 import { useCart } from '@/lib/cartContext';
 import Header from '@/components/store/Header';
-import Footer from '@/components/store/Footer';
+import Footer from '@/components/store/Footer'; import { LoyaltyDots } from '@/components/store/LaunchSections';
 import { Trash2, ArrowRight, ShoppingBag, Truck, Heart } from 'lucide-react';
 
 export default function CartPage() {
   const { cart, removeFromCart, updateQuantity, cartSubtotal } = useCart();
 
-  const freeShippingThreshold = 5000;
+  const freeShippingThreshold = 999999999;
   const standardShippingFee = 250;
   const isFreeShipping = cartSubtotal >= freeShippingThreshold;
   const remainingForFreeShipping = Math.max(0, freeShippingThreshold - cartSubtotal);
@@ -50,8 +50,8 @@ export default function CartPage() {
                   <Truck className="w-4 h-4 text-[#973C4D]" />
                   <span>
                     {isFreeShipping
-                      ? '🎉 Congratulations! You qualify for FREE Nationwide Delivery.'
-                      : `Add Rs. ${remainingForFreeShipping.toLocaleString()} more to get FREE Nationwide Shipping!`}
+                      ? 'WhatsApp: 0330 4099218'
+                      : 'WhatsApp: 0330 4099218 · Instagram: @hijab_un_nisa678'}
                   </span>
                 </div>
                 <div className="w-full h-1.5 bg-[#FBF4F1] rounded-full overflow-hidden border border-[#E8D3CE]">
@@ -157,7 +157,7 @@ export default function CartPage() {
         )}
       </main>
 
-      <Footer />
+      <LoyaltyDots /><Footer />
     </div>
   );
 }
