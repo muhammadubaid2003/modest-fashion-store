@@ -40,7 +40,7 @@ export default function Header({
             <span className="text-[#D4AF37]">✦</span>
             <span className="flex items-center gap-2"><RotateCcw className="w-3.5 h-3.5 text-[#7A1C2E]" /> INSTAGRAM @HIJAB_UN_NISA678</span>
             <span className="text-[#D4AF37]">✦</span>
-            <span className="flex items-center gap-2"><Sparkles className="w-3.5 h-3.5 text-[#D4AF37]" /> SAUDI GEORGETTE · ORGANIC MODAL · SILK</span>
+            <span className="flex items-center gap-2"><Sparkles className="w-3.5 h-3.5 text-[#D4AF37]" /> CHIFFON GEORGETTE · PRINTED · LEOPARD</span>
             <span className="text-[#D4AF37]">✦</span>
           </div>
           {/* Duplicate block for seamless infinite looping */}
@@ -51,7 +51,7 @@ export default function Header({
             <span className="text-[#D4AF37]">✦</span>
             <span className="flex items-center gap-2"><RotateCcw className="w-3.5 h-3.5 text-[#7A1C2E]" /> INSTAGRAM @HIJAB_UN_NISA678</span>
             <span className="text-[#D4AF37]">✦</span>
-            <span className="flex items-center gap-2"><Sparkles className="w-3.5 h-3.5 text-[#D4AF37]" /> SAUDI GEORGETTE · ORGANIC MODAL · SILK</span>
+            <span className="flex items-center gap-2"><Sparkles className="w-3.5 h-3.5 text-[#D4AF37]" /> CHIFFON GEORGETTE · PRINTED · LEOPARD</span>
             <span className="text-[#D4AF37]">✦</span>
           </div>
         </div>
@@ -167,11 +167,11 @@ export default function Header({
                   </h4>
                   <ul className="space-y-2.5 text-xs text-[#6B7270] font-sans">
                     <li><Link href="/collections/hijabs?fabric=chiffon" className="hover:text-[#7A1C2E] transition-colors">Royal Chiffon Hijabs</Link></li>
-                    <li><Link href="/collections/hijabs?fabric=modal" className="hover:text-[#7A1C2E] transition-colors">Organic Modal Hijabs</Link></li>
+                    <li><Link href="/collections/hijabs?fabric=modal" className="hover:text-[#7A1C2E] transition-colors">Leopard Print Hijabs</Link></li>
                     <li><Link href="/collections/hijabs?fabric=jersey" className="hover:text-[#7A1C2E] transition-colors">Luxury Premium Jersey</Link></li>
                     <li><Link href="/collections/hijabs?fabric=cotton" className="hover:text-[#7A1C2E] transition-colors">Cotton & Egyptian Lawn</Link></li>
-                    <li><Link href="/collections/hijabs?fabric=crinkle" className="hover:text-[#7A1C2E] transition-colors">Crinkle & Saudi Georgette</Link></li>
-                    <li><Link href="/collections/hijabs?fabric=silk" className="hover:text-[#7A1C2E] transition-colors">Pure Mulberry Silk</Link></li>
+                    <li><Link href="/collections/hijabs?fabric=crinkle" className="hover:text-[#7A1C2E] transition-colors">Premium Chiffon</Link></li>
+                    <li><Link href="/collections/hijabs?fabric=silk" className="hover:text-[#7A1C2E] transition-colors">Printed Hijabs</Link></li>
                   </ul>
                 </div>
 
@@ -223,13 +223,13 @@ export default function Header({
             {activeMegaMenu === 'niqabs' && (
               <div className="absolute top-full left-0 w-72 bg-[#FAF8F5] border border-[#E5D5AB] shadow-2xl p-6 z-50 text-left normal-case space-y-3 rounded-sm mt-2">
                 <h4 className="font-royal font-bold text-xs text-[#7A1C2E] uppercase tracking-[0.2em] border-b border-[#E5D5AB] pb-2">
-                  Saudi Niqab Styles
+                  Niqab Styles
                 </h4>
                 <ul className="space-y-2 text-xs text-[#6B7270] font-sans">
                   <li><Link href="/collections/niqabs?style=single" className="hover:text-[#7A1C2E]">Single Layer Lightweight</Link></li>
                   <li><Link href="/collections/niqabs?style=double" className="hover:text-[#7A1C2E]">Double Layer Full Coverage</Link></li>
-                  <li><Link href="/collections/niqabs?style=three" className="hover:text-[#7A1C2E]">Three Layer Saudi Veil</Link></li>
-                  <li><Link href="/collections/niqabs?style=saudi" className="hover:text-[#7A1C2E]">Authentic Saudi Niqab</Link></li>
+                  <li><Link href="/collections/niqabs?style=three" className="hover:text-[#7A1C2E]">Three Layer Veil</Link></li>
+                  <li><Link href="/collections/niqabs?style=saudi" className="hover:text-[#7A1C2E]">Authentic Niqab</Link></li>
                   <li><Link href="/collections/niqabs?style=half" className="hover:text-[#7A1C2E]">Half Elastic Eye-Gap Niqab</Link></li>
                   <li><Link href="/collections/niqabs?style=premium" className="hover:text-[#7A1C2E]">Ultra-Breathable Microfiber</Link></li>
                 </ul>
@@ -257,10 +257,10 @@ export default function Header({
                   Luxury Essentials
                 </h4>
                 <ul className="space-y-2 text-xs text-[#6B7270] font-sans">
-                  <li><Link href="/collections/undercaps" className="hover:text-[#7A1C2E]">Organic Cotton Undercaps</Link></li>
+                  <li><Link href="/collections/undercaps" className="hover:text-[#7A1C2E]">Hijab Caps / Undercaps</Link></li>
                   <li><Link href="/collections/accessories?type=magnets" className="hover:text-[#7A1C2E]">No-Snag Metallic Magnets</Link></li>
                   <li><Link href="/collections/accessories?type=pins" className="hover:text-[#7A1C2E]">Gold Pearl Hijab Pins</Link></li>
-                  <li><Link href="/collections/accessories?type=scrunchies" className="hover:text-[#7A1C2E]">Mulberry Silk Scrunchies</Link></li>
+                  <li><Link href="/collections/accessories?type=scrunchies" className="hover:text-[#7A1C2E]">Scrunchies</Link></li>
                   <li><Link href="/collections/accessories?type=gifting" className="hover:text-[#7A1C2E]">Royal Gifting Box Sets</Link></li>
                 </ul>
               </div>
