@@ -38,9 +38,9 @@ export default function Header({
             <span className="text-[#D4AF37]">✦</span>
             <span className="flex items-center gap-2"><ShieldCheck className="w-3.5 h-3.5 text-[#7A1C2E]" /> CASH ON DELIVERY AVAILABLE ALL OVER PAKISTAN</span>
             <span className="text-[#D4AF37]">✦</span>
-            <span className="flex items-center gap-2"><RotateCcw className="w-3.5 h-3.5 text-[#7A1C2E]" /> INSTAGRAM @HIJAB_UN_NISA678 GUARANTEE</span>
+            <span className="flex items-center gap-2"><RotateCcw className="w-3.5 h-3.5 text-[#7A1C2E]" /> INSTAGRAM @HIJAB_UN_NISA678</span>
             <span className="text-[#D4AF37]">✦</span>
-            <span className="flex items-center gap-2"><Sparkles className="w-3.5 h-3.5 text-[#D4AF37]" /> 100% BREATHABLE & ORIGINAL COUTURE FABRICS</span>
+            <span className="flex items-center gap-2"><Sparkles className="w-3.5 h-3.5 text-[#D4AF37]" /> SAUDI GEORGETTE · ORGANIC MODAL · SILK</span>
             <span className="text-[#D4AF37]">✦</span>
           </div>
           {/* Duplicate block for seamless infinite looping */}
@@ -49,9 +49,9 @@ export default function Header({
             <span className="text-[#D4AF37]">✦</span>
             <span className="flex items-center gap-2"><ShieldCheck className="w-3.5 h-3.5 text-[#7A1C2E]" /> CASH ON DELIVERY AVAILABLE ALL OVER PAKISTAN</span>
             <span className="text-[#D4AF37]">✦</span>
-            <span className="flex items-center gap-2"><RotateCcw className="w-3.5 h-3.5 text-[#7A1C2E]" /> INSTAGRAM @HIJAB_UN_NISA678 GUARANTEE</span>
+            <span className="flex items-center gap-2"><RotateCcw className="w-3.5 h-3.5 text-[#7A1C2E]" /> INSTAGRAM @HIJAB_UN_NISA678</span>
             <span className="text-[#D4AF37]">✦</span>
-            <span className="flex items-center gap-2"><Sparkles className="w-3.5 h-3.5 text-[#D4AF37]" /> 100% BREATHABLE & ORIGINAL COUTURE FABRICS</span>
+            <span className="flex items-center gap-2"><Sparkles className="w-3.5 h-3.5 text-[#D4AF37]" /> SAUDI GEORGETTE · ORGANIC MODAL · SILK</span>
             <span className="text-[#D4AF37]">✦</span>
           </div>
         </div>
